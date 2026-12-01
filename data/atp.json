@@ -92,6 +92,19 @@
  },
  {
   "source": "atp",
+  "summary": "ATP: Board of Directors Meeting",
+  "start": "2026-12-16T14:00:00-06:00",
+  "end": "2026-12-16T14:00:00-06:00",
+  "location": "ATP Office, 203 Colorado Street, Austin, Texas, 78701",
+  "url": "https://www.atptx.org/event/atp-board-of-directors-meeting-dec-16-2026/",
+  "status": "CONFIRMED",
+  "kind": "regular",
+  "uid": "10000156-1797429600-1797429600@www.atptx.org",
+  "description": "",
+  "all_day": false
+ },
+ {
+  "source": "atp",
   "summary": "ATP: Community Advisory Committee Meeting",
   "start": "2027-01-14T17:00:00-06:00",
   "end": "2027-01-14T19:00:00-06:00",
