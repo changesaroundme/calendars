@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-17T14:01:18Z",
+ "generated": "2026-12-02T19:06:09Z",
  "public_url": "https://archive.changesaroundme.com",
  "sources": {
   "_unlisted/404": {
@@ -19,6 +19,31 @@
    "files": [],
    "latest_key": "_unlisted/404/2026-10-04-0633.pdf",
    "latest": "https://archive.changesaroundme.com/_unlisted/404/latest.pdf"
+  },
+  "_unlisted/Austin 3-4 Dwelling Unit Technical Code Update": {
+   "captures": [
+    {
+     "stamp": "2026-11-15-0704",
+     "url": "https://archive.changesaroundme.com/_unlisted/Austin%203-4%20Dwelling%20Unit%20Technical%20Code%20Update/2026-11-15-0704.pdf",
+     "size": 641882,
+     "changed_lines": 2
+    },
+    {
+     "stamp": "2026-11-09-0721",
+     "url": "https://archive.changesaroundme.com/_unlisted/Austin%203-4%20Dwelling%20Unit%20Technical%20Code%20Update/2026-11-09-0721.pdf",
+     "size": 674345
+    }
+   ],
+   "files": [
+    {
+     "stamp": "2026-11-09-0721",
+     "url": "https://archive.changesaroundme.com/_unlisted/Austin%203-4%20Dwelling%20Unit%20Technical%20Code%20Update/files/2026-11-09-0721/APPENDIX%20BP%20THREE%20AND%20FOUR%20FAMILY%20DWELLINGS.pdf",
+     "size": 90750,
+     "name": "APPENDIX BP THREE AND FOUR FAMILY DWELLINGS.pdf"
+    }
+   ],
+   "latest_key": "_unlisted/Austin 3-4 Dwelling Unit Technical Code Update/2026-11-15-0704.pdf",
+   "latest": "https://archive.changesaroundme.com/_unlisted/Austin%203-4%20Dwelling%20Unit%20Technical%20Code%20Update/latest.pdf"
   },
   "_unlisted/Barton Springs Road Bridge project": {
    "captures": [
@@ -59,6 +84,18 @@
   },
   "_unlisted/Burnet Road corridor project": {
    "captures": [
+    {
+     "stamp": "2026-11-26-0659",
+     "url": "https://archive.changesaroundme.com/_unlisted/Burnet%20Road%20corridor%20project/2026-11-26-0659.pdf",
+     "size": 3813964,
+     "changed_lines": 2
+    },
+    {
+     "stamp": "2026-11-23-0639",
+     "url": "https://archive.changesaroundme.com/_unlisted/Burnet%20Road%20corridor%20project/2026-11-23-0639.pdf",
+     "size": 3813478,
+     "changed_lines": 46
+    },
     {
      "stamp": "2026-11-17-0650",
      "url": "https://archive.changesaroundme.com/_unlisted/Burnet%20Road%20corridor%20project/2026-11-17-0650.pdf",
@@ -107,6 +144,12 @@
     }
    ],
    "files": [
+    {
+     "stamp": "2026-11-26-0735",
+     "url": "https://archive.changesaroundme.com/_unlisted/Burnet%20Road%20corridor%20project/files/2026-11-26-0735/Burnet%20Road%20Traffic%20Changes%20Expected%20Week%20of%20November%2023.pdf",
+     "size": 599229,
+     "name": "Burnet Road Traffic Changes Expected Week of November 23.pdf"
+    },
     {
      "stamp": "2026-10-27-0725",
      "url": "https://archive.changesaroundme.com/_unlisted/Burnet%20Road%20corridor%20project/files/2026-10-27-0725/burnet-and-kramer.jpg",
@@ -252,20 +295,8 @@
      "name": "NoLa-Burnet - Appendix - A - Recommended Improvements.pdf"
     }
    ],
-   "latest_key": "_unlisted/Burnet Road corridor project/2026-11-17-0650.pdf",
+   "latest_key": "_unlisted/Burnet Road corridor project/2026-11-26-0659.pdf",
    "latest": "https://archive.changesaroundme.com/_unlisted/Burnet%20Road%20corridor%20project/latest.pdf"
-  },
-  "_unlisted/East Austin Parking Community survey questions": {
-   "captures": [
-    {
-     "stamp": "2026-09-01-1642",
-     "url": "https://archive.changesaroundme.com/_unlisted/East%20Austin%20Parking%20Community%20survey%20questions/2026-09-01-1642.pdf",
-     "size": 737653
-    }
-   ],
-   "files": [],
-   "latest_key": "_unlisted/East Austin Parking Community survey questions/2026-09-01-1642.pdf",
-   "latest": "https://archive.changesaroundme.com/_unlisted/East%20Austin%20Parking%20Community%20survey%20questions/latest.pdf"
   },
   "_unlisted/East Riverside Corridor Planning Initiative Survey - Round 2": {
    "captures": [
@@ -285,6 +316,38 @@
    ],
    "latest_key": "_unlisted/East Riverside Corridor Planning Initiative Survey - Round 2/2026-09-07-2351.pdf",
    "latest": "https://archive.changesaroundme.com/_unlisted/East%20Riverside%20Corridor%20Planning%20Initiative%20Survey%20-%20Round%202/latest.pdf"
+  },
+  "_unlisted/Error": {
+   "captures": [
+    {
+     "stamp": "2026-11-19-0809",
+     "url": "https://archive.changesaroundme.com/_unlisted/Error/2026-11-19-0809.pdf",
+     "size": 99441
+    },
+    {
+     "stamp": "2026-11-17-0754",
+     "url": "https://archive.changesaroundme.com/_unlisted/Error/2026-11-17-0754.pdf",
+     "size": 99435
+    },
+    {
+     "stamp": "2026-10-26-0815",
+     "url": "https://archive.changesaroundme.com/_unlisted/Error/2026-10-26-0815.pdf",
+     "size": 99413
+    },
+    {
+     "stamp": "2026-10-26-0814",
+     "url": "https://archive.changesaroundme.com/_unlisted/Error/2026-10-26-0814.pdf",
+     "size": 99412
+    },
+    {
+     "stamp": "2026-10-24-0634",
+     "url": "https://archive.changesaroundme.com/_unlisted/Error/2026-10-24-0634.pdf",
+     "size": 99412
+    }
+   ],
+   "files": [],
+   "latest_key": "_unlisted/Error/2026-11-19-0809.pdf",
+   "latest": "https://archive.changesaroundme.com/_unlisted/Error/latest.pdf"
   },
   "_unlisted/Project Open House": {
    "captures": [
@@ -1597,6 +1660,12 @@
   "capmetro-board-meetings": {
    "captures": [
     {
+     "stamp": "2026-11-19-0812",
+     "url": "https://archive.changesaroundme.com/capmetro-board-meetings/2026-11-19-0812.pdf",
+     "size": 271003,
+     "changed_lines": 5
+    },
+    {
      "stamp": "2026-11-07-0652",
      "url": "https://archive.changesaroundme.com/capmetro-board-meetings/2026-11-07-0652.pdf",
      "size": 269903,
@@ -1628,7 +1697,7 @@
      "name": "PublicInvolvementPolicy.docx"
     }
    ],
-   "latest_key": "capmetro-board-meetings/2026-11-07-0652.pdf",
+   "latest_key": "capmetro-board-meetings/2026-11-19-0812.pdf",
    "latest": "https://archive.changesaroundme.com/capmetro-board-meetings/latest.pdf"
   },
   "capmetro-fare-increase": {
@@ -1988,6 +2057,12 @@
   "capmetro-service-changes-jan-2027": {
    "captures": [
     {
+     "stamp": "2026-12-02-1259",
+     "url": "https://archive.changesaroundme.com/capmetro-service-changes-jan-2027/2026-12-02-1259.pdf",
+     "size": 466769,
+     "changed_lines": 3
+    },
+    {
      "stamp": "2026-11-01-0644",
      "url": "https://archive.changesaroundme.com/capmetro-service-changes-jan-2027/2026-11-01-0644.pdf",
      "size": 438206,
@@ -2013,13 +2088,91 @@
    ],
    "files": [
     {
+     "stamp": "2026-12-02-1300",
+     "url": "https://archive.changesaroundme.com/capmetro-service-changes-jan-2027/files/2026-12-02-1300/capmetro_utpages-frequencies_jan27.pdf",
+     "size": 55755,
+     "name": "capmetro_utpages-frequencies_jan27.pdf"
+    },
+    {
+     "stamp": "2026-12-02-1300",
+     "url": "https://archive.changesaroundme.com/capmetro-service-changes-jan-2027/files/2026-12-02-1300/990.pdf",
+     "size": 203050,
+     "name": "990.pdf"
+    },
+    {
+     "stamp": "2026-12-02-1300",
+     "url": "https://archive.changesaroundme.com/capmetro-service-changes-jan-2027/files/2026-12-02-1300/801.pdf",
+     "size": 1302535,
+     "name": "801.pdf"
+    },
+    {
+     "stamp": "2026-12-02-1300",
+     "url": "https://archive.changesaroundme.com/capmetro-service-changes-jan-2027/files/2026-12-02-1300/466.pdf",
+     "size": 165428,
+     "name": "466.pdf"
+    },
+    {
+     "stamp": "2026-12-02-1300",
+     "url": "https://archive.changesaroundme.com/capmetro-service-changes-jan-2027/files/2026-12-02-1300/465.pdf",
+     "size": 155366,
+     "name": "465.pdf"
+    },
+    {
+     "stamp": "2026-12-02-1300",
+     "url": "https://archive.changesaroundme.com/capmetro-service-changes-jan-2027/files/2026-12-02-1300/337.pdf",
+     "size": 820469,
+     "name": "337.pdf"
+    },
+    {
+     "stamp": "2026-12-02-1300",
+     "url": "https://archive.changesaroundme.com/capmetro-service-changes-jan-2027/files/2026-12-02-1300/322.pdf",
+     "size": 570703,
+     "name": "322.pdf"
+    },
+    {
+     "stamp": "2026-12-02-1300",
+     "url": "https://archive.changesaroundme.com/capmetro-service-changes-jan-2027/files/2026-12-02-1300/311.pdf",
+     "size": 789313,
+     "name": "311.pdf"
+    },
+    {
+     "stamp": "2026-12-02-1300",
+     "url": "https://archive.changesaroundme.com/capmetro-service-changes-jan-2027/files/2026-12-02-1300/300.pdf",
+     "size": 988144,
+     "name": "300.pdf"
+    },
+    {
+     "stamp": "2026-12-02-1300",
+     "url": "https://archive.changesaroundme.com/capmetro-service-changes-jan-2027/files/2026-12-02-1300/171.pdf",
+     "size": 191704,
+     "name": "171.pdf"
+    },
+    {
+     "stamp": "2026-12-02-1300",
+     "url": "https://archive.changesaroundme.com/capmetro-service-changes-jan-2027/files/2026-12-02-1300/020.pdf",
+     "size": 1067624,
+     "name": "020.pdf"
+    },
+    {
+     "stamp": "2026-12-02-1300",
+     "url": "https://archive.changesaroundme.com/capmetro-service-changes-jan-2027/files/2026-12-02-1300/018.pdf",
+     "size": 912966,
+     "name": "018.pdf"
+    },
+    {
+     "stamp": "2026-12-02-1300",
+     "url": "https://archive.changesaroundme.com/capmetro-service-changes-jan-2027/files/2026-12-02-1300/007.pdf",
+     "size": 1282241,
+     "name": "007.pdf"
+    },
+    {
      "stamp": "2026-09-29-0712",
      "url": "https://archive.changesaroundme.com/capmetro-service-changes-jan-2027/files/2026-09-29-0712/proposed_jan2027_railschedule_weekday.pdf",
      "size": 179613,
      "name": "proposed_jan2027_railschedule_weekday.pdf"
     }
    ],
-   "latest_key": "capmetro-service-changes-jan-2027/2026-11-01-0644.pdf",
+   "latest_key": "capmetro-service-changes-jan-2027/2026-12-02-1259.pdf",
    "latest": "https://archive.changesaroundme.com/capmetro-service-changes-jan-2027/latest.pdf"
   },
   "capmetro-service-standards-guidelines": {
@@ -2213,26 +2366,13 @@
   "coa-3-4-dwelling-unit-code-update": {
    "captures": [
     {
-     "stamp": "2026-11-15-0704",
-     "url": "https://archive.changesaroundme.com/coa-3-4-dwelling-unit-code-update/2026-11-15-0704.pdf",
-     "size": 641882,
-     "changed_lines": 2
-    },
-    {
-     "stamp": "2026-11-09-0721",
-     "url": "https://archive.changesaroundme.com/coa-3-4-dwelling-unit-code-update/2026-11-09-0721.pdf",
-     "size": 674345
+     "stamp": "2026-12-02-0923",
+     "url": "https://archive.changesaroundme.com/coa-3-4-dwelling-unit-code-update/2026-12-02-0923.pdf",
+     "size": 725380
     }
    ],
-   "files": [
-    {
-     "stamp": "2026-11-09-0721",
-     "url": "https://archive.changesaroundme.com/coa-3-4-dwelling-unit-code-update/files/2026-11-09-0721/APPENDIX%20BP%20THREE%20AND%20FOUR%20FAMILY%20DWELLINGS.pdf",
-     "size": 90750,
-     "name": "APPENDIX BP THREE AND FOUR FAMILY DWELLINGS.pdf"
-    }
-   ],
-   "latest_key": "coa-3-4-dwelling-unit-code-update/2026-11-15-0704.pdf",
+   "files": [],
+   "latest_key": "coa-3-4-dwelling-unit-code-update/2026-12-02-0923.pdf",
    "latest": "https://archive.changesaroundme.com/coa-3-4-dwelling-unit-code-update/latest.pdf"
   },
   "coa-airport-corridor": {
@@ -2366,6 +2506,30 @@
   "coa-barton-springs-road-bridge": {
    "captures": [
     {
+     "stamp": "2026-11-29-0630",
+     "url": "https://archive.changesaroundme.com/coa-barton-springs-road-bridge/2026-11-29-0630.pdf",
+     "size": 15066372,
+     "changed_lines": 45
+    },
+    {
+     "stamp": "2026-11-26-0631",
+     "url": "https://archive.changesaroundme.com/coa-barton-springs-road-bridge/2026-11-26-0631.pdf",
+     "size": 18786351,
+     "changed_lines": 91
+    },
+    {
+     "stamp": "2026-11-23-0638",
+     "url": "https://archive.changesaroundme.com/coa-barton-springs-road-bridge/2026-11-23-0638.pdf",
+     "size": 17805048,
+     "changed_lines": 114
+    },
+    {
+     "stamp": "2026-11-20-0648",
+     "url": "https://archive.changesaroundme.com/coa-barton-springs-road-bridge/2026-11-20-0648.pdf",
+     "size": 17851084,
+     "changed_lines": 126
+    },
+    {
      "stamp": "2026-11-17-0643",
      "url": "https://archive.changesaroundme.com/coa-barton-springs-road-bridge/2026-11-17-0643.pdf",
      "size": 14264229,
@@ -2385,17 +2549,41 @@
    ],
    "files": [
     {
+     "stamp": "2026-11-20-0750",
+     "url": "https://archive.changesaroundme.com/coa-barton-springs-road-bridge/files/2026-11-20-0750/22x34_BSB_Schematic_Exhibit75_PUBLIC_REV_20261118%201.pdf",
+     "size": 6696839,
+     "name": "22x34_BSB_Schematic_Exhibit75_PUBLIC_REV_20261118 1.pdf"
+    },
+    {
      "stamp": "2026-11-11-0638",
      "url": "https://archive.changesaroundme.com/coa-barton-springs-road-bridge/files/2026-11-11-0638/BSRB%20BCER%20Public%20Release%20Redacted_Prepared%20for%20Accessibility_Updated%20on%205-15-26.pdf",
      "size": 102740267,
      "name": "BSRB BCER Public Release Redacted_Prepared for Accessibility_Updated on 5-15-26.pdf"
     }
    ],
-   "latest_key": "coa-barton-springs-road-bridge/2026-11-17-0643.pdf",
+   "latest_key": "coa-barton-springs-road-bridge/2026-11-29-0630.pdf",
    "latest": "https://archive.changesaroundme.com/coa-barton-springs-road-bridge/latest.pdf"
   },
   "coa-central-city-district-plan": {
    "captures": [
+    {
+     "stamp": "2026-11-26-0737",
+     "url": "https://archive.changesaroundme.com/coa-central-city-district-plan/2026-11-26-0737.pdf",
+     "size": 5452784,
+     "changed_lines": 30
+    },
+    {
+     "stamp": "2026-11-23-0646",
+     "url": "https://archive.changesaroundme.com/coa-central-city-district-plan/2026-11-23-0646.pdf",
+     "size": 5449716,
+     "changed_lines": 3
+    },
+    {
+     "stamp": "2026-11-20-0823",
+     "url": "https://archive.changesaroundme.com/coa-central-city-district-plan/2026-11-20-0823.pdf",
+     "size": 5449176,
+     "changed_lines": 5
+    },
     {
      "stamp": "2026-11-17-0725",
      "url": "https://archive.changesaroundme.com/coa-central-city-district-plan/2026-11-17-0725.pdf",
@@ -2474,6 +2662,12 @@
     }
    ],
    "files": [
+    {
+     "stamp": "2026-11-26-0757",
+     "url": "https://archive.changesaroundme.com/coa-central-city-district-plan/files/2026-11-26-0757/2026.11.25_Place%20Types%20Brochure_web%20version.pdf",
+     "size": 2814073,
+     "name": "2026.11.25_Place Types Brochure_web version.pdf"
+    },
     {
      "stamp": "2026-11-17-0753",
      "url": "https://archive.changesaroundme.com/coa-central-city-district-plan/files/2026-11-17-0753/2016%20South%20Central%20Waterfront%20Vision%20Framework.pdf",
@@ -2595,7 +2789,7 @@
      "name": "20100624-151_ Agenda Backup (Master Plan  - Part 1).PDF"
     }
    ],
-   "latest_key": "coa-central-city-district-plan/2026-11-17-0725.pdf",
+   "latest_key": "coa-central-city-district-plan/2026-11-26-0737.pdf",
    "latest": "https://archive.changesaroundme.com/coa-central-city-district-plan/latest.pdf"
   },
   "coa-cesar-chavez-renaming": {
@@ -2929,28 +3123,13 @@
   "coa-east-austin-parking-survey": {
    "captures": [
     {
-     "stamp": "2026-11-17-0754",
-     "url": "https://archive.changesaroundme.com/coa-east-austin-parking-survey/2026-11-17-0754.pdf",
-     "size": 99435
-    },
-    {
-     "stamp": "2026-10-26-0815",
-     "url": "https://archive.changesaroundme.com/coa-east-austin-parking-survey/2026-10-26-0815.pdf",
-     "size": 99413
-    },
-    {
-     "stamp": "2026-10-26-0814",
-     "url": "https://archive.changesaroundme.com/coa-east-austin-parking-survey/2026-10-26-0814.pdf",
-     "size": 99412
-    },
-    {
-     "stamp": "2026-10-24-0634",
-     "url": "https://archive.changesaroundme.com/coa-east-austin-parking-survey/2026-10-24-0634.pdf",
-     "size": 99412
+     "stamp": "2026-09-01-1642",
+     "url": "https://archive.changesaroundme.com/coa-east-austin-parking-survey/2026-09-01-1642.pdf",
+     "size": 737653
     }
    ],
    "files": [],
-   "latest_key": "coa-east-austin-parking-survey/2026-11-17-0754.pdf",
+   "latest_key": "coa-east-austin-parking-survey/2026-09-01-1642.pdf",
    "latest": "https://archive.changesaroundme.com/coa-east-austin-parking-survey/latest.pdf"
   },
   "coa-east-oltorf-safety-mobility": {
@@ -2973,6 +3152,12 @@
   },
   "coa-east-riverside-corridor-planning": {
    "captures": [
+    {
+     "stamp": "2026-11-20-0827",
+     "url": "https://archive.changesaroundme.com/coa-east-riverside-corridor-planning/2026-11-20-0827.pdf",
+     "size": 2665746,
+     "changed_lines": 2
+    },
     {
      "stamp": "2026-11-11-0646",
      "url": "https://archive.changesaroundme.com/coa-east-riverside-corridor-planning/2026-11-11-0646.pdf",
@@ -3070,7 +3255,7 @@
      "name": "ETOD Policy Plan_One Pager.pdf"
     }
    ],
-   "latest_key": "coa-east-riverside-corridor-planning/2026-11-11-0646.pdf",
+   "latest_key": "coa-east-riverside-corridor-planning/2026-11-20-0827.pdf",
    "latest": "https://archive.changesaroundme.com/coa-east-riverside-corridor-planning/latest.pdf"
   },
   "coa-eilers-park-survey-1": {
@@ -3295,6 +3480,24 @@
   "coa-grove-riverside-site": {
    "captures": [
     {
+     "stamp": "2026-12-01-0648",
+     "url": "https://archive.changesaroundme.com/coa-grove-riverside-site/2026-12-01-0648.pdf",
+     "size": 1895189,
+     "changed_lines": 10
+    },
+    {
+     "stamp": "2026-11-22-0658",
+     "url": "https://archive.changesaroundme.com/coa-grove-riverside-site/2026-11-22-0658.pdf",
+     "size": 1885790,
+     "changed_lines": 8
+    },
+    {
+     "stamp": "2026-11-19-0645",
+     "url": "https://archive.changesaroundme.com/coa-grove-riverside-site/2026-11-19-0645.pdf",
+     "size": 2156483,
+     "changed_lines": 24
+    },
+    {
      "stamp": "2026-11-15-0648",
      "url": "https://archive.changesaroundme.com/coa-grove-riverside-site/2026-11-15-0648.pdf",
      "size": 2139062,
@@ -3344,7 +3547,7 @@
      "name": "Grove-Riverside-Open-House-Boards-November-2026.pdf"
     }
    ],
-   "latest_key": "coa-grove-riverside-site/2026-11-15-0648.pdf",
+   "latest_key": "coa-grove-riverside-site/2026-12-01-0648.pdf",
    "latest": "https://archive.changesaroundme.com/coa-grove-riverside-site/latest.pdf"
   },
   "coa-holly-shores-vision-plan": {
@@ -4786,6 +4989,12 @@
   "coa-northeast-district-plan": {
    "captures": [
     {
+     "stamp": "2026-11-19-0705",
+     "url": "https://archive.changesaroundme.com/coa-northeast-district-plan/2026-11-19-0705.pdf",
+     "size": 1801918,
+     "changed_lines": 4
+    },
+    {
      "stamp": "2026-09-20-1120",
      "url": "https://archive.changesaroundme.com/coa-northeast-district-plan/2026-09-20-1120.pdf",
      "size": 1797071
@@ -4853,7 +5062,7 @@
      "name": "April_012026-Summary.pdf"
     }
    ],
-   "latest_key": "coa-northeast-district-plan/2026-09-20-1120.pdf",
+   "latest_key": "coa-northeast-district-plan/2026-11-19-0705.pdf",
    "latest": "https://archive.changesaroundme.com/coa-northeast-district-plan/latest.pdf"
   },
   "coa-our-future-35": {
@@ -5469,6 +5678,12 @@
   "coa-south-lamar-corridor": {
    "captures": [
     {
+     "stamp": "2026-11-26-0814",
+     "url": "https://archive.changesaroundme.com/coa-south-lamar-corridor/2026-11-26-0814.pdf",
+     "size": 1248669,
+     "changed_lines": 358
+    },
+    {
      "stamp": "2026-11-11-0707",
      "url": "https://archive.changesaroundme.com/coa-south-lamar-corridor/2026-11-11-0707.pdf",
      "size": 1292703
@@ -5482,7 +5697,7 @@
      "name": "CDS-Action-Plan-Map.pdf"
     }
    ],
-   "latest_key": "coa-south-lamar-corridor/2026-11-11-0707.pdf",
+   "latest_key": "coa-south-lamar-corridor/2026-11-26-0814.pdf",
    "latest": "https://archive.changesaroundme.com/coa-south-lamar-corridor/latest.pdf"
   },
   "coa-transit-enhancement-infrastructure-report": {
@@ -5790,6 +6005,18 @@
   "coa-urban-trails-wayfinding-survey": {
    "captures": [
     {
+     "stamp": "2026-11-29-0720",
+     "url": "https://archive.changesaroundme.com/coa-urban-trails-wayfinding-survey/2026-11-29-0720.pdf",
+     "size": 1839358,
+     "changed_lines": 4
+    },
+    {
+     "stamp": "2026-11-22-0728",
+     "url": "https://archive.changesaroundme.com/coa-urban-trails-wayfinding-survey/2026-11-22-0728.pdf",
+     "size": 1886544,
+     "changed_lines": 8
+    },
+    {
      "stamp": "2026-11-10-0805",
      "url": "https://archive.changesaroundme.com/coa-urban-trails-wayfinding-survey/2026-11-10-0805.pdf",
      "size": 1885679,
@@ -5814,7 +6041,7 @@
     }
    ],
    "files": [],
-   "latest_key": "coa-urban-trails-wayfinding-survey/2026-11-10-0805.pdf",
+   "latest_key": "coa-urban-trails-wayfinding-survey/2026-11-29-0720.pdf",
    "latest": "https://archive.changesaroundme.com/coa-urban-trails-wayfinding-survey/latest.pdf"
   },
   "coa-west-campus-transportation-plan": {
@@ -5885,6 +6112,18 @@
   },
   "ctrma-290-extension-open-house": {
    "captures": [
+    {
+     "stamp": "2026-11-20-0830",
+     "url": "https://archive.changesaroundme.com/ctrma-290-extension-open-house/2026-11-20-0830.pdf",
+     "size": 13163916,
+     "changed_lines": 2
+    },
+    {
+     "stamp": "2026-11-19-0818",
+     "url": "https://archive.changesaroundme.com/ctrma-290-extension-open-house/2026-11-19-0818.pdf",
+     "size": 13164139,
+     "changed_lines": 2
+    },
     {
      "stamp": "2026-11-14-0902",
      "url": "https://archive.changesaroundme.com/ctrma-290-extension-open-house/2026-11-14-0902.pdf",
@@ -6037,11 +6276,17 @@
      "name": "second-renewed-nepa-assignment-mou.pdf"
     }
    ],
-   "latest_key": "ctrma-290-extension-open-house/2026-11-14-0902.pdf",
+   "latest_key": "ctrma-290-extension-open-house/2026-11-20-0830.pdf",
    "latest": "https://archive.changesaroundme.com/ctrma-290-extension-open-house/latest.pdf"
   },
   "ercot-board": {
    "captures": [
+    {
+     "stamp": "2026-11-19-0913",
+     "url": "https://archive.changesaroundme.com/ercot-board/2026-11-19-0913.pdf",
+     "size": 94081,
+     "changed_lines": 2
+    },
     {
      "stamp": "2026-10-17-0932",
      "url": "https://archive.changesaroundme.com/ercot-board/2026-10-17-0932.pdf",
@@ -6055,6 +6300,12 @@
     }
    ],
    "files": [
+    {
+     "stamp": "2026-11-19-0914",
+     "url": "https://archive.changesaroundme.com/ercot-board/files/2026-11-19-0914/ERCOT-Monthly-Operational-Overview-October-2026.pdf",
+     "size": 1185246,
+     "name": "ERCOT-Monthly-Operational-Overview-October-2026.pdf"
+    },
     {
      "stamp": "2026-10-17-0932",
      "url": "https://archive.changesaroundme.com/ercot-board/files/2026-10-17-0932/ERCOT-Monthly-Operational-Overview-September.pdf",
@@ -6110,11 +6361,17 @@
      "name": "ERCOT-Monthly-Operational-Overview-April-2026.pdf"
     }
    ],
-   "latest_key": "ercot-board/2026-10-17-0932.pdf",
+   "latest_key": "ercot-board/2026-11-19-0913.pdf",
    "latest": "https://archive.changesaroundme.com/ercot-board/latest.pdf"
   },
   "ercot-news-releases": {
    "captures": [
+    {
+     "stamp": "2026-12-02-1305",
+     "url": "https://archive.changesaroundme.com/ercot-news-releases/2026-12-02-1305.pdf",
+     "size": 67045,
+     "changed_lines": 1
+    },
     {
      "stamp": "2026-11-13-0804",
      "url": "https://archive.changesaroundme.com/ercot-news-releases/2026-11-13-0804.pdf",
@@ -6128,7 +6385,7 @@
     }
    ],
    "files": [],
-   "latest_key": "ercot-news-releases/2026-11-13-0804.pdf",
+   "latest_key": "ercot-news-releases/2026-12-02-1305.pdf",
    "latest": "https://archive.changesaroundme.com/ercot-news-releases/latest.pdf"
   },
   "ercot-trending-topics": {
@@ -6992,12 +7249,24 @@
   "ercot-trending-topics-2023": {
    "captures": [
     {
+     "stamp": "2026-11-26-0837",
+     "url": "https://archive.changesaroundme.com/ercot-trending-topics-2023/2026-11-26-0837.pdf",
+     "size": 91535,
+     "changed_lines": 2
+    },
+    {
      "stamp": "2026-09-26-0727",
      "url": "https://archive.changesaroundme.com/ercot-trending-topics-2023/2026-09-26-0727.pdf",
      "size": 90841
     }
    ],
    "files": [
+    {
+     "stamp": "2026-11-26-0838",
+     "url": "https://archive.changesaroundme.com/ercot-trending-topics-2023/files/2026-11-26-0838/ERCOT_TXANS_One_pager.pdf",
+     "size": 17668827,
+     "name": "ERCOT_TXANS_One_pager.pdf"
+    },
     {
      "stamp": "2026-09-26-0744",
      "url": "https://archive.changesaroundme.com/ercot-trending-topics-2023/files/2026-09-26-0744/Wind_One_Pager_June_2020.pdf",
@@ -7239,7 +7508,7 @@
      "name": "2020_Accomplishments_FINAL.pdf"
     }
    ],
-   "latest_key": "ercot-trending-topics-2023/2026-09-26-0727.pdf",
+   "latest_key": "ercot-trending-topics-2023/2026-11-26-0837.pdf",
    "latest": "https://archive.changesaroundme.com/ercot-trending-topics-2023/latest.pdf"
   },
   "ercot-trending-topics-2024": {
@@ -7379,6 +7648,12 @@
   "trailcons-holly-shores": {
    "captures": [
     {
+     "stamp": "2026-11-22-0745",
+     "url": "https://archive.changesaroundme.com/trailcons-holly-shores/2026-11-22-0745.pdf",
+     "size": 3714194,
+     "changed_lines": 1
+    },
+    {
      "stamp": "2026-11-16-0820",
      "url": "https://archive.changesaroundme.com/trailcons-holly-shores/2026-11-16-0820.pdf",
      "size": 3743234,
@@ -7434,11 +7709,17 @@
      "name": "20191205-070_ Agenda Backup_ Draft Ordinance.PDF"
     }
    ],
-   "latest_key": "trailcons-holly-shores/2026-11-16-0820.pdf",
+   "latest_key": "trailcons-holly-shores/2026-11-22-0745.pdf",
    "latest": "https://archive.changesaroundme.com/trailcons-holly-shores/latest.pdf"
   },
   "txdot-bike-ped-coordinators": {
    "captures": [
+    {
+     "stamp": "2026-12-02-1304",
+     "url": "https://archive.changesaroundme.com/txdot-bike-ped-coordinators/2026-12-02-1304.pdf",
+     "size": 1346119,
+     "changed_lines": 12
+    },
     {
      "stamp": "2026-11-13-0803",
      "url": "https://archive.changesaroundme.com/txdot-bike-ped-coordinators/2026-11-13-0803.pdf",
@@ -7458,11 +7739,17 @@
     }
    ],
    "files": [],
-   "latest_key": "txdot-bike-ped-coordinators/2026-11-13-0803.pdf",
+   "latest_key": "txdot-bike-ped-coordinators/2026-12-02-1304.pdf",
    "latest": "https://archive.changesaroundme.com/txdot-bike-ped-coordinators/latest.pdf"
   },
   "txdot-utp-public-involvement": {
    "captures": [
+    {
+     "stamp": "2026-11-19-0912",
+     "url": "https://archive.changesaroundme.com/txdot-utp-public-involvement/2026-11-19-0912.pdf",
+     "size": 1788777,
+     "changed_lines": 8
+    },
     {
      "stamp": "2026-10-21-0716",
      "url": "https://archive.changesaroundme.com/txdot-utp-public-involvement/2026-10-21-0716.pdf",
@@ -7501,7 +7788,7 @@
      "name": "07012026-utp2027-july-public-meeting.pptx"
     }
    ],
-   "latest_key": "txdot-utp-public-involvement/2026-10-21-0716.pdf",
+   "latest_key": "txdot-utp-public-involvement/2026-11-19-0912.pdf",
    "latest": "https://archive.changesaroundme.com/txdot-utp-public-involvement/latest.pdf"
   }
  }
