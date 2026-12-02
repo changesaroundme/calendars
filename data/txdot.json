@@ -126,7 +126,7 @@
   "status": "CONFIRMED",
   "kind": "regular",
   "uid": "txdot-texas-transportation-commission-20261029T1000@calendars.changesaroundme.com",
-  "description": "Agenda: https://www.txdot.gov/content/dam/docs/commission/2026/1029/agenda.pdf\nVideo: https://txdot.new.swagit.com/videos/405510",
+  "description": "Agenda: https://www.txdot.gov/content/dam/docs/commission/2026/1029/agenda.pdf\nVideo: https://txdot.new.swagit.com/videos/405510\nMinutes: https://www.txdot.gov/content/dam/docs/commission/2026/1029/minutes.pdf",
   "all_day": false
  },
  {
@@ -139,19 +139,19 @@
   "status": "CONFIRMED",
   "kind": "regular",
   "uid": "txdot-texas-transportation-commission-20261120T1000@calendars.changesaroundme.com",
-  "description": "Agenda: https://www.txdot.gov/content/dam/docs/commission/2026/1120/agenda.pdf",
+  "description": "Agenda: https://www.txdot.gov/content/dam/docs/commission/2026/1120/agenda.pdf\nVideo: https://txdot.new.swagit.com/videos/410549",
   "all_day": false
  },
  {
   "source": "txdot",
   "summary": "TTC: Meeting",
-  "start": "2026-12-17T10:00:00",
-  "end": "2026-12-17T14:00:00",
+  "start": "2026-12-16T10:00:00",
+  "end": "2026-12-16T14:00:00",
   "location": "Ric Williamson Hearing Room, Dewitt C. Greer Building, 125 E. 11th St., Austin, TX",
   "url": "https://www.txdot.gov/about/leadership/texas-transportation-commission/meeting-dates-agendas.html",
   "status": "CONFIRMED",
   "kind": "regular",
-  "uid": "txdot-texas-transportation-commission-20261217T1000@calendars.changesaroundme.com",
+  "uid": "txdot-texas-transportation-commission-20261216T1000@calendars.changesaroundme.com",
   "description": "",
   "all_day": false
  }
