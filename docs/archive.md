@@ -1,4 +1,4 @@
-*Every saved copy in the web archive, oldest to newest. Each page's **latest** link always points at its newest copy, so it can be cited even after the page itself changes or disappears; the dated links are the individual captures, and the files are the documents the page linked to, saved when first seen. Updated 17 Nov 2026 08:01 — regenerated on every build as `docs/archive.md` in the calendars repo; [[Archive]] is a copy of that file.*
+*Every saved copy in the web archive, oldest to newest. Each page's **latest** link always points at its newest copy, so it can be cited even after the page itself changes or disappears; the dated links are the individual captures, and the files are the documents the page linked to, saved when first seen. Updated 2 Dec 2026 13:06 — regenerated on every build as `docs/archive.md` in the calendars repo; [[Archive]] is a copy of that file.*
 
 ## City of Austin (CoA)
 
@@ -18,10 +18,7 @@ Files:
 
 [page](https://publicinput.com/3-4_dwellingcode) · [latest copy](https://archive.changesaroundme.com/coa-3-4-dwelling-unit-code-update/latest.pdf)
 
-Captures: [9 Nov 2026 07:21](https://archive.changesaroundme.com/coa-3-4-dwelling-unit-code-update/2026-11-09-0721.pdf), [15 Nov 2026 07:04](https://archive.changesaroundme.com/coa-3-4-dwelling-unit-code-update/2026-11-15-0704.pdf)
-
-Files:
-- [APPENDIX BP THREE AND FOUR FAMILY DWELLINGS.pdf](https://archive.changesaroundme.com/coa-3-4-dwelling-unit-code-update/files/2026-11-09-0721/APPENDIX%20BP%20THREE%20AND%20FOUR%20FAMILY%20DWELLINGS.pdf) — 9 Nov 2026 07:21, 91 KB
+Captures: [2 Dec 2026 09:23](https://archive.changesaroundme.com/coa-3-4-dwelling-unit-code-update/2026-12-02-0923.pdf)
 
 ### Airport Corridor Webpage
 
@@ -63,10 +60,11 @@ Files:
 
 [page](https://publicinput.com/x45024) · [latest copy](https://archive.changesaroundme.com/coa-barton-springs-road-bridge/latest.pdf)
 
-Captures: [11 Nov 2026 06:37](https://archive.changesaroundme.com/coa-barton-springs-road-bridge/2026-11-11-0637.pdf), [14 Nov 2026 07:20](https://archive.changesaroundme.com/coa-barton-springs-road-bridge/2026-11-14-0720.pdf), [17 Nov 2026 06:43](https://archive.changesaroundme.com/coa-barton-springs-road-bridge/2026-11-17-0643.pdf)
+Captures: [11 Nov 2026 06:37](https://archive.changesaroundme.com/coa-barton-springs-road-bridge/2026-11-11-0637.pdf), [14 Nov 2026 07:20](https://archive.changesaroundme.com/coa-barton-springs-road-bridge/2026-11-14-0720.pdf), [17 Nov 2026 06:43](https://archive.changesaroundme.com/coa-barton-springs-road-bridge/2026-11-17-0643.pdf), [20 Nov 2026 06:48](https://archive.changesaroundme.com/coa-barton-springs-road-bridge/2026-11-20-0648.pdf), [23 Nov 2026 06:38](https://archive.changesaroundme.com/coa-barton-springs-road-bridge/2026-11-23-0638.pdf), [26 Nov 2026 06:31](https://archive.changesaroundme.com/coa-barton-springs-road-bridge/2026-11-26-0631.pdf), [29 Nov 2026 06:30](https://archive.changesaroundme.com/coa-barton-springs-road-bridge/2026-11-29-0630.pdf)
 
 Files:
 - [BSRB BCER Public Release Redacted_Prepared for Accessibility_Updated on 5-15-26.pdf](https://archive.changesaroundme.com/coa-barton-springs-road-bridge/files/2026-11-11-0638/BSRB%20BCER%20Public%20Release%20Redacted_Prepared%20for%20Accessibility_Updated%20on%205-15-26.pdf) — 11 Nov 2026 06:38, 102.7 MB
+- [22x34_BSB_Schematic_Exhibit75_PUBLIC_REV_20261118 1.pdf](https://archive.changesaroundme.com/coa-barton-springs-road-bridge/files/2026-11-20-0750/22x34_BSB_Schematic_Exhibit75_PUBLIC_REV_20261118%201.pdf) — 20 Nov 2026 07:50, 6.7 MB
 
 ### C20-2024-004 Citywide Density Bonus Program
 
@@ -91,7 +89,7 @@ Files:
 
 [page](https://www.speakupaustin.org/centralcity) · [latest copy](https://archive.changesaroundme.com/coa-central-city-district-plan/latest.pdf)
 
-Captures: [1 Sep 2026 16:39](https://archive.changesaroundme.com/coa-central-city-district-plan/2026-09-01-1639.pdf), [20 Sep 2026 11:12](https://archive.changesaroundme.com/coa-central-city-district-plan/2026-09-20-1112.pdf), [24 Sep 2026 06:50](https://archive.changesaroundme.com/coa-central-city-district-plan/2026-09-24-0650.pdf), [27 Sep 2026 06:40](https://archive.changesaroundme.com/coa-central-city-district-plan/2026-09-27-0640.pdf), [30 Sep 2026 07:55](https://archive.changesaroundme.com/coa-central-city-district-plan/2026-09-30-0755.pdf), [13 Oct 2026 06:33](https://archive.changesaroundme.com/coa-central-city-district-plan/2026-10-13-0633.pdf), [19 Oct 2026 07:47](https://archive.changesaroundme.com/coa-central-city-district-plan/2026-10-19-0747.pdf), [30 Oct 2026 06:32](https://archive.changesaroundme.com/coa-central-city-district-plan/2026-10-30-0632.pdf), [5 Nov 2026 06:35](https://archive.changesaroundme.com/coa-central-city-district-plan/2026-11-05-0635.pdf), [8 Nov 2026 06:32](https://archive.changesaroundme.com/coa-central-city-district-plan/2026-11-08-0632.pdf), [11 Nov 2026 06:44](https://archive.changesaroundme.com/coa-central-city-district-plan/2026-11-11-0644.pdf), [14 Nov 2026 08:39](https://archive.changesaroundme.com/coa-central-city-district-plan/2026-11-14-0839.pdf), [17 Nov 2026 07:25](https://archive.changesaroundme.com/coa-central-city-district-plan/2026-11-17-0725.pdf)
+Captures: [1 Sep 2026 16:39](https://archive.changesaroundme.com/coa-central-city-district-plan/2026-09-01-1639.pdf), [20 Sep 2026 11:12](https://archive.changesaroundme.com/coa-central-city-district-plan/2026-09-20-1112.pdf), [24 Sep 2026 06:50](https://archive.changesaroundme.com/coa-central-city-district-plan/2026-09-24-0650.pdf), [27 Sep 2026 06:40](https://archive.changesaroundme.com/coa-central-city-district-plan/2026-09-27-0640.pdf), [30 Sep 2026 07:55](https://archive.changesaroundme.com/coa-central-city-district-plan/2026-09-30-0755.pdf), [13 Oct 2026 06:33](https://archive.changesaroundme.com/coa-central-city-district-plan/2026-10-13-0633.pdf), [19 Oct 2026 07:47](https://archive.changesaroundme.com/coa-central-city-district-plan/2026-10-19-0747.pdf), [30 Oct 2026 06:32](https://archive.changesaroundme.com/coa-central-city-district-plan/2026-10-30-0632.pdf), [5 Nov 2026 06:35](https://archive.changesaroundme.com/coa-central-city-district-plan/2026-11-05-0635.pdf), [8 Nov 2026 06:32](https://archive.changesaroundme.com/coa-central-city-district-plan/2026-11-08-0632.pdf), [11 Nov 2026 06:44](https://archive.changesaroundme.com/coa-central-city-district-plan/2026-11-11-0644.pdf), [14 Nov 2026 08:39](https://archive.changesaroundme.com/coa-central-city-district-plan/2026-11-14-0839.pdf), [17 Nov 2026 07:25](https://archive.changesaroundme.com/coa-central-city-district-plan/2026-11-17-0725.pdf), [20 Nov 2026 08:23](https://archive.changesaroundme.com/coa-central-city-district-plan/2026-11-20-0823.pdf), [23 Nov 2026 06:46](https://archive.changesaroundme.com/coa-central-city-district-plan/2026-11-23-0646.pdf), [26 Nov 2026 07:37](https://archive.changesaroundme.com/coa-central-city-district-plan/2026-11-26-0737.pdf)
 
 Files:
 - [20100624-151_ Agenda Backup (Master Plan  - Part 1).PDF](https://archive.changesaroundme.com/coa-central-city-district-plan/files/2026-09-18-2353/20100624-151_%20Agenda%20Backup%20%28Master%20Plan%20%20-%20Part%201%29.PDF) — 18 Sep 2026 23:53, 3.1 MB
@@ -114,6 +112,7 @@ Files:
 - [ca-combined-np.pdf](https://archive.changesaroundme.com/coa-central-city-district-plan/files/2026-09-27-0641/ca-combined-np.pdf) — 27 Sep 2026 06:41, 18.1 MB
 - [gsrc-np.pdf](https://archive.changesaroundme.com/coa-central-city-district-plan/files/2026-09-27-0641/gsrc-np.pdf) — 27 Sep 2026 06:41, 11.4 MB
 - [2016 South Central Waterfront Vision Framework.pdf](https://archive.changesaroundme.com/coa-central-city-district-plan/files/2026-11-17-0753/2016%20South%20Central%20Waterfront%20Vision%20Framework.pdf) — 17 Nov 2026 07:53, 14.7 MB
+- [2026.11.25_Place Types Brochure_web version.pdf](https://archive.changesaroundme.com/coa-central-city-district-plan/files/2026-11-26-0757/2026.11.25_Place%20Types%20Brochure_web%20version.pdf) — 26 Nov 2026 07:57, 2.8 MB
 
 ### César Chávez Street Renaming
 
@@ -174,13 +173,13 @@ Files:
 
 [page](https://publicinput.com/East-Austin-Parking) · [latest copy](https://archive.changesaroundme.com/coa-east-austin-parking-survey/latest.pdf)
 
-Captures: [24 Oct 2026 06:34](https://archive.changesaroundme.com/coa-east-austin-parking-survey/2026-10-24-0634.pdf), [26 Oct 2026 08:14](https://archive.changesaroundme.com/coa-east-austin-parking-survey/2026-10-26-0814.pdf), [26 Oct 2026 08:15](https://archive.changesaroundme.com/coa-east-austin-parking-survey/2026-10-26-0815.pdf), [17 Nov 2026 07:54](https://archive.changesaroundme.com/coa-east-austin-parking-survey/2026-11-17-0754.pdf)
+Captures: [1 Sep 2026 16:42](https://archive.changesaroundme.com/coa-east-austin-parking-survey/2026-09-01-1642.pdf)
 
 ### East Riverside Corridor Planning Initiative
 
 [page](https://www.speakupaustin.org/ERCPlanning) · [latest copy](https://archive.changesaroundme.com/coa-east-riverside-corridor-planning/latest.pdf)
 
-Captures: [1 Sep 2026 16:42](https://archive.changesaroundme.com/coa-east-riverside-corridor-planning/2026-09-01-1642.pdf), [20 Sep 2026 11:15](https://archive.changesaroundme.com/coa-east-riverside-corridor-planning/2026-09-20-1115.pdf), [27 Oct 2026 08:19](https://archive.changesaroundme.com/coa-east-riverside-corridor-planning/2026-10-27-0819.pdf), [30 Oct 2026 06:37](https://archive.changesaroundme.com/coa-east-riverside-corridor-planning/2026-10-30-0637.pdf), [11 Nov 2026 06:46](https://archive.changesaroundme.com/coa-east-riverside-corridor-planning/2026-11-11-0646.pdf)
+Captures: [1 Sep 2026 16:42](https://archive.changesaroundme.com/coa-east-riverside-corridor-planning/2026-09-01-1642.pdf), [20 Sep 2026 11:15](https://archive.changesaroundme.com/coa-east-riverside-corridor-planning/2026-09-20-1115.pdf), [27 Oct 2026 08:19](https://archive.changesaroundme.com/coa-east-riverside-corridor-planning/2026-10-27-0819.pdf), [30 Oct 2026 06:37](https://archive.changesaroundme.com/coa-east-riverside-corridor-planning/2026-10-30-0637.pdf), [11 Nov 2026 06:46](https://archive.changesaroundme.com/coa-east-riverside-corridor-planning/2026-11-11-0646.pdf), [20 Nov 2026 08:27](https://archive.changesaroundme.com/coa-east-riverside-corridor-planning/2026-11-20-0827.pdf)
 
 Files:
 - [ETOD Policy Plan_One Pager.pdf](https://archive.changesaroundme.com/coa-east-riverside-corridor-planning/files/2026-09-01-1601/ETOD%20Policy%20Plan_One%20Pager.pdf) — 1 Sep 2026 16:01, 0.5 MB
@@ -244,7 +243,7 @@ Files:
 
 [page](https://www.speakupaustin.org/Grove-Riverside) · [latest copy](https://archive.changesaroundme.com/coa-grove-riverside-site/latest.pdf)
 
-Captures: [20 Sep 2026 11:18](https://archive.changesaroundme.com/coa-grove-riverside-site/2026-09-20-1118.pdf), [7 Oct 2026 06:38](https://archive.changesaroundme.com/coa-grove-riverside-site/2026-10-07-0638.pdf), [31 Oct 2026 07:25](https://archive.changesaroundme.com/coa-grove-riverside-site/2026-10-31-0725.pdf), [3 Nov 2026 06:31](https://archive.changesaroundme.com/coa-grove-riverside-site/2026-11-03-0631.pdf), [6 Nov 2026 06:31](https://archive.changesaroundme.com/coa-grove-riverside-site/2026-11-06-0631.pdf), [9 Nov 2026 07:08](https://archive.changesaroundme.com/coa-grove-riverside-site/2026-11-09-0708.pdf), [15 Nov 2026 06:48](https://archive.changesaroundme.com/coa-grove-riverside-site/2026-11-15-0648.pdf)
+Captures: [20 Sep 2026 11:18](https://archive.changesaroundme.com/coa-grove-riverside-site/2026-09-20-1118.pdf), [7 Oct 2026 06:38](https://archive.changesaroundme.com/coa-grove-riverside-site/2026-10-07-0638.pdf), [31 Oct 2026 07:25](https://archive.changesaroundme.com/coa-grove-riverside-site/2026-10-31-0725.pdf), [3 Nov 2026 06:31](https://archive.changesaroundme.com/coa-grove-riverside-site/2026-11-03-0631.pdf), [6 Nov 2026 06:31](https://archive.changesaroundme.com/coa-grove-riverside-site/2026-11-06-0631.pdf), [9 Nov 2026 07:08](https://archive.changesaroundme.com/coa-grove-riverside-site/2026-11-09-0708.pdf), [15 Nov 2026 06:48](https://archive.changesaroundme.com/coa-grove-riverside-site/2026-11-15-0648.pdf), [19 Nov 2026 06:45](https://archive.changesaroundme.com/coa-grove-riverside-site/2026-11-19-0645.pdf), [22 Nov 2026 06:58](https://archive.changesaroundme.com/coa-grove-riverside-site/2026-11-22-0658.pdf), [1 Dec 2026 06:48](https://archive.changesaroundme.com/coa-grove-riverside-site/2026-12-01-0648.pdf)
 
 Files:
 - [Grove-Riverside-Open-House-Boards-November-2026.pdf](https://archive.changesaroundme.com/coa-grove-riverside-site/files/2026-11-15-0658/Grove-Riverside-Open-House-Boards-November-2026.pdf) — 15 Nov 2026 06:58, 8.4 MB
@@ -507,7 +506,7 @@ Files:
 
 [page](https://www.speakupaustin.org/northeastdistrict) · [latest copy](https://archive.changesaroundme.com/coa-northeast-district-plan/latest.pdf)
 
-Captures: [20 Sep 2026 11:20](https://archive.changesaroundme.com/coa-northeast-district-plan/2026-09-20-1120.pdf)
+Captures: [20 Sep 2026 11:20](https://archive.changesaroundme.com/coa-northeast-district-plan/2026-09-20-1120.pdf), [19 Nov 2026 07:05](https://archive.changesaroundme.com/coa-northeast-district-plan/2026-11-19-0705.pdf)
 
 Files:
 - [April_012026-Summary.pdf](https://archive.changesaroundme.com/coa-northeast-district-plan/files/2026-09-19-0000/April_012026-Summary.pdf) — 19 Sep 2026 00:00, 93 KB
@@ -649,7 +648,7 @@ Files:
 
 [page](https://www.speakupaustin.org/southlamar) · [latest copy](https://archive.changesaroundme.com/coa-south-lamar-corridor/latest.pdf)
 
-Captures: [11 Nov 2026 07:07](https://archive.changesaroundme.com/coa-south-lamar-corridor/2026-11-11-0707.pdf)
+Captures: [11 Nov 2026 07:07](https://archive.changesaroundme.com/coa-south-lamar-corridor/2026-11-11-0707.pdf), [26 Nov 2026 08:14](https://archive.changesaroundme.com/coa-south-lamar-corridor/2026-11-26-0814.pdf)
 
 Files:
 - [CDS-Action-Plan-Map.pdf](https://archive.changesaroundme.com/coa-south-lamar-corridor/files/2026-11-11-0708/CDS-Action-Plan-Map.pdf) — 11 Nov 2026 07:08, 89.8 MB
@@ -714,7 +713,7 @@ Files:
 
 [page](https://www.speakupaustin.org/m45528) · [latest copy](https://archive.changesaroundme.com/coa-urban-trails-wayfinding-survey/latest.pdf)
 
-Captures: [1 Sep 2026 16:55](https://archive.changesaroundme.com/coa-urban-trails-wayfinding-survey/2026-09-01-1655.pdf), [19 Sep 2026 00:01](https://archive.changesaroundme.com/coa-urban-trails-wayfinding-survey/2026-09-19-0001.pdf), [4 Nov 2026 06:30](https://archive.changesaroundme.com/coa-urban-trails-wayfinding-survey/2026-11-04-0630.pdf), [10 Nov 2026 08:05](https://archive.changesaroundme.com/coa-urban-trails-wayfinding-survey/2026-11-10-0805.pdf)
+Captures: [1 Sep 2026 16:55](https://archive.changesaroundme.com/coa-urban-trails-wayfinding-survey/2026-09-01-1655.pdf), [19 Sep 2026 00:01](https://archive.changesaroundme.com/coa-urban-trails-wayfinding-survey/2026-09-19-0001.pdf), [4 Nov 2026 06:30](https://archive.changesaroundme.com/coa-urban-trails-wayfinding-survey/2026-11-04-0630.pdf), [10 Nov 2026 08:05](https://archive.changesaroundme.com/coa-urban-trails-wayfinding-survey/2026-11-10-0805.pdf), [22 Nov 2026 07:28](https://archive.changesaroundme.com/coa-urban-trails-wayfinding-survey/2026-11-22-0728.pdf), [29 Nov 2026 07:20](https://archive.changesaroundme.com/coa-urban-trails-wayfinding-survey/2026-11-29-0720.pdf)
 
 ### West Campus Transportation Plan
 
@@ -970,7 +969,7 @@ Files:
 
 [page](https://www.capmetro.org/public-involvement/board-meetings) · [latest copy](https://archive.changesaroundme.com/capmetro-board-meetings/latest.pdf)
 
-Captures: [25 Sep 2026 06:31](https://archive.changesaroundme.com/capmetro-board-meetings/2026-09-25-0631.pdf), [8 Oct 2026 08:21](https://archive.changesaroundme.com/capmetro-board-meetings/2026-10-08-0821.pdf), [21 Oct 2026 07:11](https://archive.changesaroundme.com/capmetro-board-meetings/2026-10-21-0711.pdf), [7 Nov 2026 06:52](https://archive.changesaroundme.com/capmetro-board-meetings/2026-11-07-0652.pdf)
+Captures: [25 Sep 2026 06:31](https://archive.changesaroundme.com/capmetro-board-meetings/2026-09-25-0631.pdf), [8 Oct 2026 08:21](https://archive.changesaroundme.com/capmetro-board-meetings/2026-10-08-0821.pdf), [21 Oct 2026 07:11](https://archive.changesaroundme.com/capmetro-board-meetings/2026-10-21-0711.pdf), [7 Nov 2026 06:52](https://archive.changesaroundme.com/capmetro-board-meetings/2026-11-07-0652.pdf), [19 Nov 2026 08:12](https://archive.changesaroundme.com/capmetro-board-meetings/2026-11-19-0812.pdf)
 
 Files:
 - [PublicInvolvementPolicy.docx](https://archive.changesaroundme.com/capmetro-board-meetings/files/2026-09-25-0632/PublicInvolvementPolicy.docx) — 25 Sep 2026 06:32, 89 KB
@@ -994,10 +993,23 @@ Captures: [5 Oct 2026 06:37](https://archive.changesaroundme.com/capmetro-metrob
 
 [page](https://www.capmetro.org/servicechange/proposed-january-2027-service-changes) · [latest copy](https://archive.changesaroundme.com/capmetro-service-changes-jan-2027/latest.pdf)
 
-Captures: [29 Sep 2026 06:57](https://archive.changesaroundme.com/capmetro-service-changes-jan-2027/2026-09-29-0657.pdf), [2 Oct 2026 06:33](https://archive.changesaroundme.com/capmetro-service-changes-jan-2027/2026-10-02-0633.pdf), [27 Oct 2026 09:26](https://archive.changesaroundme.com/capmetro-service-changes-jan-2027/2026-10-27-0926.pdf), [1 Nov 2026 06:44](https://archive.changesaroundme.com/capmetro-service-changes-jan-2027/2026-11-01-0644.pdf)
+Captures: [29 Sep 2026 06:57](https://archive.changesaroundme.com/capmetro-service-changes-jan-2027/2026-09-29-0657.pdf), [2 Oct 2026 06:33](https://archive.changesaroundme.com/capmetro-service-changes-jan-2027/2026-10-02-0633.pdf), [27 Oct 2026 09:26](https://archive.changesaroundme.com/capmetro-service-changes-jan-2027/2026-10-27-0926.pdf), [1 Nov 2026 06:44](https://archive.changesaroundme.com/capmetro-service-changes-jan-2027/2026-11-01-0644.pdf), [2 Dec 2026 12:59](https://archive.changesaroundme.com/capmetro-service-changes-jan-2027/2026-12-02-1259.pdf)
 
 Files:
 - [proposed_jan2027_railschedule_weekday.pdf](https://archive.changesaroundme.com/capmetro-service-changes-jan-2027/files/2026-09-29-0712/proposed_jan2027_railschedule_weekday.pdf) — 29 Sep 2026 07:12, 0.2 MB
+- [007.pdf](https://archive.changesaroundme.com/capmetro-service-changes-jan-2027/files/2026-12-02-1300/007.pdf) — 2 Dec 2026 13:00, 1.3 MB
+- [018.pdf](https://archive.changesaroundme.com/capmetro-service-changes-jan-2027/files/2026-12-02-1300/018.pdf) — 2 Dec 2026 13:00, 0.9 MB
+- [020.pdf](https://archive.changesaroundme.com/capmetro-service-changes-jan-2027/files/2026-12-02-1300/020.pdf) — 2 Dec 2026 13:00, 1.1 MB
+- [171.pdf](https://archive.changesaroundme.com/capmetro-service-changes-jan-2027/files/2026-12-02-1300/171.pdf) — 2 Dec 2026 13:00, 0.2 MB
+- [300.pdf](https://archive.changesaroundme.com/capmetro-service-changes-jan-2027/files/2026-12-02-1300/300.pdf) — 2 Dec 2026 13:00, 1.0 MB
+- [311.pdf](https://archive.changesaroundme.com/capmetro-service-changes-jan-2027/files/2026-12-02-1300/311.pdf) — 2 Dec 2026 13:00, 0.8 MB
+- [322.pdf](https://archive.changesaroundme.com/capmetro-service-changes-jan-2027/files/2026-12-02-1300/322.pdf) — 2 Dec 2026 13:00, 0.6 MB
+- [337.pdf](https://archive.changesaroundme.com/capmetro-service-changes-jan-2027/files/2026-12-02-1300/337.pdf) — 2 Dec 2026 13:00, 0.8 MB
+- [465.pdf](https://archive.changesaroundme.com/capmetro-service-changes-jan-2027/files/2026-12-02-1300/465.pdf) — 2 Dec 2026 13:00, 0.2 MB
+- [466.pdf](https://archive.changesaroundme.com/capmetro-service-changes-jan-2027/files/2026-12-02-1300/466.pdf) — 2 Dec 2026 13:00, 0.2 MB
+- [801.pdf](https://archive.changesaroundme.com/capmetro-service-changes-jan-2027/files/2026-12-02-1300/801.pdf) — 2 Dec 2026 13:00, 1.3 MB
+- [990.pdf](https://archive.changesaroundme.com/capmetro-service-changes-jan-2027/files/2026-12-02-1300/990.pdf) — 2 Dec 2026 13:00, 0.2 MB
+- [capmetro_utpages-frequencies_jan27.pdf](https://archive.changesaroundme.com/capmetro-service-changes-jan-2027/files/2026-12-02-1300/capmetro_utpages-frequencies_jan27.pdf) — 2 Dec 2026 13:00, 56 KB
 
 ### Rail and Trail Improvements
 
@@ -1106,7 +1118,7 @@ Files:
 
 [page](https://290extensionproject.com/openhouse/) · [latest copy](https://archive.changesaroundme.com/ctrma-290-extension-open-house/latest.pdf)
 
-Captures: [30 Sep 2026 12:14](https://archive.changesaroundme.com/ctrma-290-extension-open-house/2026-09-30-1214.pdf), [2 Oct 2026 06:37](https://archive.changesaroundme.com/ctrma-290-extension-open-house/2026-10-02-0637.pdf), [3 Oct 2026 09:35](https://archive.changesaroundme.com/ctrma-290-extension-open-house/2026-10-03-0935.pdf), [6 Oct 2026 09:57](https://archive.changesaroundme.com/ctrma-290-extension-open-house/2026-10-06-0957.pdf), [10 Oct 2026 09:21](https://archive.changesaroundme.com/ctrma-290-extension-open-house/2026-10-10-0921.pdf), [13 Oct 2026 06:42](https://archive.changesaroundme.com/ctrma-290-extension-open-house/2026-10-13-0642.pdf), [16 Oct 2026 08:43](https://archive.changesaroundme.com/ctrma-290-extension-open-house/2026-10-16-0843.pdf), [17 Oct 2026 09:30](https://archive.changesaroundme.com/ctrma-290-extension-open-house/2026-10-17-0930.pdf), [19 Oct 2026 08:27](https://archive.changesaroundme.com/ctrma-290-extension-open-house/2026-10-19-0827.pdf), [20 Oct 2026 06:48](https://archive.changesaroundme.com/ctrma-290-extension-open-house/2026-10-20-0648.pdf), [22 Oct 2026 10:38](https://archive.changesaroundme.com/ctrma-290-extension-open-house/2026-10-22-1038.pdf), [27 Oct 2026 09:31](https://archive.changesaroundme.com/ctrma-290-extension-open-house/2026-10-27-0931.pdf), [30 Oct 2026 06:39](https://archive.changesaroundme.com/ctrma-290-extension-open-house/2026-10-30-0639.pdf), [31 Oct 2026 18:10](https://archive.changesaroundme.com/ctrma-290-extension-open-house/2026-10-31-1810.pdf), [3 Nov 2026 06:37](https://archive.changesaroundme.com/ctrma-290-extension-open-house/2026-11-03-0637.pdf), [4 Nov 2026 06:49](https://archive.changesaroundme.com/ctrma-290-extension-open-house/2026-11-04-0649.pdf), [5 Nov 2026 06:38](https://archive.changesaroundme.com/ctrma-290-extension-open-house/2026-11-05-0638.pdf), [10 Nov 2026 08:30](https://archive.changesaroundme.com/ctrma-290-extension-open-house/2026-11-10-0830.pdf), [11 Nov 2026 07:08](https://archive.changesaroundme.com/ctrma-290-extension-open-house/2026-11-11-0708.pdf), [13 Nov 2026 07:57](https://archive.changesaroundme.com/ctrma-290-extension-open-house/2026-11-13-0757.pdf), [14 Nov 2026 09:02](https://archive.changesaroundme.com/ctrma-290-extension-open-house/2026-11-14-0902.pdf)
+Captures: [30 Sep 2026 12:14](https://archive.changesaroundme.com/ctrma-290-extension-open-house/2026-09-30-1214.pdf), [2 Oct 2026 06:37](https://archive.changesaroundme.com/ctrma-290-extension-open-house/2026-10-02-0637.pdf), [3 Oct 2026 09:35](https://archive.changesaroundme.com/ctrma-290-extension-open-house/2026-10-03-0935.pdf), [6 Oct 2026 09:57](https://archive.changesaroundme.com/ctrma-290-extension-open-house/2026-10-06-0957.pdf), [10 Oct 2026 09:21](https://archive.changesaroundme.com/ctrma-290-extension-open-house/2026-10-10-0921.pdf), [13 Oct 2026 06:42](https://archive.changesaroundme.com/ctrma-290-extension-open-house/2026-10-13-0642.pdf), [16 Oct 2026 08:43](https://archive.changesaroundme.com/ctrma-290-extension-open-house/2026-10-16-0843.pdf), [17 Oct 2026 09:30](https://archive.changesaroundme.com/ctrma-290-extension-open-house/2026-10-17-0930.pdf), [19 Oct 2026 08:27](https://archive.changesaroundme.com/ctrma-290-extension-open-house/2026-10-19-0827.pdf), [20 Oct 2026 06:48](https://archive.changesaroundme.com/ctrma-290-extension-open-house/2026-10-20-0648.pdf), [22 Oct 2026 10:38](https://archive.changesaroundme.com/ctrma-290-extension-open-house/2026-10-22-1038.pdf), [27 Oct 2026 09:31](https://archive.changesaroundme.com/ctrma-290-extension-open-house/2026-10-27-0931.pdf), [30 Oct 2026 06:39](https://archive.changesaroundme.com/ctrma-290-extension-open-house/2026-10-30-0639.pdf), [31 Oct 2026 18:10](https://archive.changesaroundme.com/ctrma-290-extension-open-house/2026-10-31-1810.pdf), [3 Nov 2026 06:37](https://archive.changesaroundme.com/ctrma-290-extension-open-house/2026-11-03-0637.pdf), [4 Nov 2026 06:49](https://archive.changesaroundme.com/ctrma-290-extension-open-house/2026-11-04-0649.pdf), [5 Nov 2026 06:38](https://archive.changesaroundme.com/ctrma-290-extension-open-house/2026-11-05-0638.pdf), [10 Nov 2026 08:30](https://archive.changesaroundme.com/ctrma-290-extension-open-house/2026-11-10-0830.pdf), [11 Nov 2026 07:08](https://archive.changesaroundme.com/ctrma-290-extension-open-house/2026-11-11-0708.pdf), [13 Nov 2026 07:57](https://archive.changesaroundme.com/ctrma-290-extension-open-house/2026-11-13-0757.pdf), [14 Nov 2026 09:02](https://archive.changesaroundme.com/ctrma-290-extension-open-house/2026-11-14-0902.pdf), [19 Nov 2026 08:18](https://archive.changesaroundme.com/ctrma-290-extension-open-house/2026-11-19-0818.pdf), [20 Nov 2026 08:30](https://archive.changesaroundme.com/ctrma-290-extension-open-house/2026-11-20-0830.pdf)
 
 Files:
 - [second-renewed-nepa-assignment-mou.pdf](https://archive.changesaroundme.com/ctrma-290-extension-open-house/files/2026-09-30-1214/second-renewed-nepa-assignment-mou.pdf) — 30 Sep 2026 12:14, 0.5 MB
@@ -1142,13 +1154,13 @@ Files:
 
 [page](https://www.txdot.gov/about/advisory-committees/bicycle-pedestrian-advisory-committee/regional-coordination-planning.html) · [latest copy](https://archive.changesaroundme.com/txdot-bike-ped-coordinators/latest.pdf)
 
-Captures: [20 Sep 2026 11:08](https://archive.changesaroundme.com/txdot-bike-ped-coordinators/2026-09-20-1108.pdf), [17 Oct 2026 09:31](https://archive.changesaroundme.com/txdot-bike-ped-coordinators/2026-10-17-0931.pdf), [13 Nov 2026 08:03](https://archive.changesaroundme.com/txdot-bike-ped-coordinators/2026-11-13-0803.pdf)
+Captures: [20 Sep 2026 11:08](https://archive.changesaroundme.com/txdot-bike-ped-coordinators/2026-09-20-1108.pdf), [17 Oct 2026 09:31](https://archive.changesaroundme.com/txdot-bike-ped-coordinators/2026-10-17-0931.pdf), [13 Nov 2026 08:03](https://archive.changesaroundme.com/txdot-bike-ped-coordinators/2026-11-13-0803.pdf), [2 Dec 2026 13:04](https://archive.changesaroundme.com/txdot-bike-ped-coordinators/2026-12-02-1304.pdf)
 
 ### UTP public involvement
 
 [page](https://www.txdot.gov/projects/planning/utp/utp-public-involvement.html) · [latest copy](https://archive.changesaroundme.com/txdot-utp-public-involvement/latest.pdf)
 
-Captures: [20 Sep 2026 11:08](https://archive.changesaroundme.com/txdot-utp-public-involvement/2026-09-20-1108.pdf), [21 Oct 2026 07:16](https://archive.changesaroundme.com/txdot-utp-public-involvement/2026-10-21-0716.pdf)
+Captures: [20 Sep 2026 11:08](https://archive.changesaroundme.com/txdot-utp-public-involvement/2026-09-20-1108.pdf), [21 Oct 2026 07:16](https://archive.changesaroundme.com/txdot-utp-public-involvement/2026-10-21-0716.pdf), [19 Nov 2026 09:12](https://archive.changesaroundme.com/txdot-utp-public-involvement/2026-11-19-0912.pdf)
 
 Files:
 - [07012026-utp2027-july-public-meeting.pptx](https://archive.changesaroundme.com/txdot-utp-public-involvement/files/2026-09-20-1149/07012026-utp2027-july-public-meeting.pptx) — 20 Sep 2026 11:49, 5.5 MB
@@ -1162,7 +1174,7 @@ Files:
 
 [page](https://www.ercot.com/committees/board) · [latest copy](https://archive.changesaroundme.com/ercot-board/latest.pdf)
 
-Captures: [26 Sep 2026 09:29](https://archive.changesaroundme.com/ercot-board/2026-09-26-0929.pdf), [17 Oct 2026 09:32](https://archive.changesaroundme.com/ercot-board/2026-10-17-0932.pdf)
+Captures: [26 Sep 2026 09:29](https://archive.changesaroundme.com/ercot-board/2026-09-26-0929.pdf), [17 Oct 2026 09:32](https://archive.changesaroundme.com/ercot-board/2026-10-17-0932.pdf), [19 Nov 2026 09:13](https://archive.changesaroundme.com/ercot-board/2026-11-19-0913.pdf)
 
 Files:
 - [ERCOT-Monthly-Operational-Overview-April-2026.pdf](https://archive.changesaroundme.com/ercot-board/files/2026-09-26-0930/ERCOT-Monthly-Operational-Overview-April-2026.pdf) — 26 Sep 2026 09:30, 1.2 MB
@@ -1174,12 +1186,13 @@ Files:
 - [ERCOT-Monthly-Operational-Overview-June-2026.pdf](https://archive.changesaroundme.com/ercot-board/files/2026-09-26-0930/ERCOT-Monthly-Operational-Overview-June-2026.pdf) — 26 Sep 2026 09:30, 1.1 MB
 - [ERCOT-Monthly-Operational-Overview-March-2026.pdf](https://archive.changesaroundme.com/ercot-board/files/2026-09-26-0930/ERCOT-Monthly-Operational-Overview-March-2026.pdf) — 26 Sep 2026 09:30, 1.2 MB
 - [ERCOT-Monthly-Operational-Overview-September.pdf](https://archive.changesaroundme.com/ercot-board/files/2026-10-17-0932/ERCOT-Monthly-Operational-Overview-September.pdf) — 17 Oct 2026 09:32, 1.4 MB
+- [ERCOT-Monthly-Operational-Overview-October-2026.pdf](https://archive.changesaroundme.com/ercot-board/files/2026-11-19-0914/ERCOT-Monthly-Operational-Overview-October-2026.pdf) — 19 Nov 2026 09:14, 1.2 MB
 
 ### News Releases
 
 [page](https://www.ercot.com/news/releases) · [latest copy](https://archive.changesaroundme.com/ercot-news-releases/latest.pdf)
 
-Captures: [26 Sep 2026 09:27](https://archive.changesaroundme.com/ercot-news-releases/2026-09-26-0927.pdf), [13 Nov 2026 08:04](https://archive.changesaroundme.com/ercot-news-releases/2026-11-13-0804.pdf)
+Captures: [26 Sep 2026 09:27](https://archive.changesaroundme.com/ercot-news-releases/2026-09-26-0927.pdf), [13 Nov 2026 08:04](https://archive.changesaroundme.com/ercot-news-releases/2026-11-13-0804.pdf), [2 Dec 2026 13:05](https://archive.changesaroundme.com/ercot-news-releases/2026-12-02-1305.pdf)
 
 ### Trending Topics
 
@@ -1363,7 +1376,7 @@ Files:
 
 [page](https://www.ercot.com/news/trendingtopics/2023) · [latest copy](https://archive.changesaroundme.com/ercot-trending-topics-2023/latest.pdf)
 
-Captures: [26 Sep 2026 07:27](https://archive.changesaroundme.com/ercot-trending-topics-2023/2026-09-26-0727.pdf)
+Captures: [26 Sep 2026 07:27](https://archive.changesaroundme.com/ercot-trending-topics-2023/2026-09-26-0727.pdf), [26 Nov 2026 08:37](https://archive.changesaroundme.com/ercot-trending-topics-2023/2026-11-26-0837.pdf)
 
 Files:
 - [2020_Accomplishments_FINAL.pdf](https://archive.changesaroundme.com/ercot-trending-topics-2023/files/2026-09-26-0744/2020_Accomplishments_FINAL.pdf) — 26 Sep 2026 07:44, 0.8 MB
@@ -1406,6 +1419,7 @@ Files:
 - [Use-of-Energy-Conservation-2024.pdf](https://archive.changesaroundme.com/ercot-trending-topics-2023/files/2026-09-26-0744/Use-of-Energy-Conservation-2024.pdf) — 26 Sep 2026 07:44, 0.2 MB
 - [West_Texas_One_Pager_May_2020.pdf](https://archive.changesaroundme.com/ercot-trending-topics-2023/files/2026-09-26-0744/West_Texas_One_Pager_May_2020.pdf) — 26 Sep 2026 07:44, 0.2 MB
 - [Wind_One_Pager_June_2020.pdf](https://archive.changesaroundme.com/ercot-trending-topics-2023/files/2026-09-26-0744/Wind_One_Pager_June_2020.pdf) — 26 Sep 2026 07:44, 0.2 MB
+- [ERCOT_TXANS_One_pager.pdf](https://archive.changesaroundme.com/ercot-trending-topics-2023/files/2026-11-26-0838/ERCOT_TXANS_One_pager.pdf) — 26 Nov 2026 08:38, 17.7 MB
 
 ### Trending Topics 2024
 
@@ -1431,7 +1445,7 @@ Files:
 
 [page](https://thetrailconservancy.org/projects/holly-shores-projects/) · [latest copy](https://archive.changesaroundme.com/trailcons-holly-shores/latest.pdf)
 
-Captures: [1 Oct 2026 06:45](https://archive.changesaroundme.com/trailcons-holly-shores/2026-10-01-0645.pdf), [15 Oct 2026 06:30](https://archive.changesaroundme.com/trailcons-holly-shores/2026-10-15-0630.pdf), [21 Oct 2026 07:17](https://archive.changesaroundme.com/trailcons-holly-shores/2026-10-21-0717.pdf), [7 Nov 2026 06:56](https://archive.changesaroundme.com/trailcons-holly-shores/2026-11-07-0656.pdf), [10 Nov 2026 08:33](https://archive.changesaroundme.com/trailcons-holly-shores/2026-11-10-0833.pdf), [16 Nov 2026 08:20](https://archive.changesaroundme.com/trailcons-holly-shores/2026-11-16-0820.pdf)
+Captures: [1 Oct 2026 06:45](https://archive.changesaroundme.com/trailcons-holly-shores/2026-10-01-0645.pdf), [15 Oct 2026 06:30](https://archive.changesaroundme.com/trailcons-holly-shores/2026-10-15-0630.pdf), [21 Oct 2026 07:17](https://archive.changesaroundme.com/trailcons-holly-shores/2026-10-21-0717.pdf), [7 Nov 2026 06:56](https://archive.changesaroundme.com/trailcons-holly-shores/2026-11-07-0656.pdf), [10 Nov 2026 08:33](https://archive.changesaroundme.com/trailcons-holly-shores/2026-11-10-0833.pdf), [16 Nov 2026 08:20](https://archive.changesaroundme.com/trailcons-holly-shores/2026-11-16-0820.pdf), [22 Nov 2026 07:45](https://archive.changesaroundme.com/trailcons-holly-shores/2026-11-22-0745.pdf)
 
 Files:
 - [20191205-070_ Agenda Backup_ Draft Ordinance.PDF](https://archive.changesaroundme.com/trailcons-holly-shores/files/2026-10-01-0645/20191205-070_%20Agenda%20Backup_%20Draft%20Ordinance.PDF) — 1 Oct 2026 06:45, 22 KB
@@ -1446,6 +1460,13 @@ Files:
 
 Captures: [1 Oct 2026 06:31](https://archive.changesaroundme.com/_unlisted/404/2026-10-01-0631.pdf), [4 Oct 2026 06:33](https://archive.changesaroundme.com/_unlisted/404/2026-10-04-0633.pdf)
 
+### Austin 3-4 Dwelling Unit Technical Code Update
+
+Captures: [9 Nov 2026 07:21](https://archive.changesaroundme.com/_unlisted/Austin%203-4%20Dwelling%20Unit%20Technical%20Code%20Update/2026-11-09-0721.pdf), [15 Nov 2026 07:04](https://archive.changesaroundme.com/_unlisted/Austin%203-4%20Dwelling%20Unit%20Technical%20Code%20Update/2026-11-15-0704.pdf)
+
+Files:
+- [APPENDIX BP THREE AND FOUR FAMILY DWELLINGS.pdf](https://archive.changesaroundme.com/_unlisted/Austin%203-4%20Dwelling%20Unit%20Technical%20Code%20Update/files/2026-11-09-0721/APPENDIX%20BP%20THREE%20AND%20FOUR%20FAMILY%20DWELLINGS.pdf) — 9 Nov 2026 07:21, 91 KB
+
 ### Barton Springs Road Bridge project
 
 Captures: [1 Sep 2026 16:36](https://archive.changesaroundme.com/_unlisted/Barton%20Springs%20Road%20Bridge%20project/2026-09-01-1636.pdf), [3 Oct 2026 07:32](https://archive.changesaroundme.com/_unlisted/Barton%20Springs%20Road%20Bridge%20project/2026-10-03-0732.pdf), [22 Oct 2026 10:20](https://archive.changesaroundme.com/_unlisted/Barton%20Springs%20Road%20Bridge%20project/2026-10-22-1020.pdf), [30 Oct 2026 06:30](https://archive.changesaroundme.com/_unlisted/Barton%20Springs%20Road%20Bridge%20project/2026-10-30-0630.pdf)
@@ -1455,7 +1476,7 @@ Files:
 
 ### Burnet Road corridor project
 
-Captures: [20 Sep 2026 11:09](https://archive.changesaroundme.com/_unlisted/Burnet%20Road%20corridor%20project/2026-09-20-1109.pdf), [9 Oct 2026 08:51](https://archive.changesaroundme.com/_unlisted/Burnet%20Road%20corridor%20project/2026-10-09-0851.pdf), [13 Oct 2026 06:31](https://archive.changesaroundme.com/_unlisted/Burnet%20Road%20corridor%20project/2026-10-13-0631.pdf), [16 Oct 2026 06:34](https://archive.changesaroundme.com/_unlisted/Burnet%20Road%20corridor%20project/2026-10-16-0634.pdf), [22 Oct 2026 10:20](https://archive.changesaroundme.com/_unlisted/Burnet%20Road%20corridor%20project/2026-10-22-1020.pdf), [27 Oct 2026 07:05](https://archive.changesaroundme.com/_unlisted/Burnet%20Road%20corridor%20project/2026-10-27-0705.pdf), [5 Nov 2026 06:34](https://archive.changesaroundme.com/_unlisted/Burnet%20Road%20corridor%20project/2026-11-05-0634.pdf), [17 Nov 2026 06:50](https://archive.changesaroundme.com/_unlisted/Burnet%20Road%20corridor%20project/2026-11-17-0650.pdf)
+Captures: [20 Sep 2026 11:09](https://archive.changesaroundme.com/_unlisted/Burnet%20Road%20corridor%20project/2026-09-20-1109.pdf), [9 Oct 2026 08:51](https://archive.changesaroundme.com/_unlisted/Burnet%20Road%20corridor%20project/2026-10-09-0851.pdf), [13 Oct 2026 06:31](https://archive.changesaroundme.com/_unlisted/Burnet%20Road%20corridor%20project/2026-10-13-0631.pdf), [16 Oct 2026 06:34](https://archive.changesaroundme.com/_unlisted/Burnet%20Road%20corridor%20project/2026-10-16-0634.pdf), [22 Oct 2026 10:20](https://archive.changesaroundme.com/_unlisted/Burnet%20Road%20corridor%20project/2026-10-22-1020.pdf), [27 Oct 2026 07:05](https://archive.changesaroundme.com/_unlisted/Burnet%20Road%20corridor%20project/2026-10-27-0705.pdf), [5 Nov 2026 06:34](https://archive.changesaroundme.com/_unlisted/Burnet%20Road%20corridor%20project/2026-11-05-0634.pdf), [17 Nov 2026 06:50](https://archive.changesaroundme.com/_unlisted/Burnet%20Road%20corridor%20project/2026-11-17-0650.pdf), [23 Nov 2026 06:39](https://archive.changesaroundme.com/_unlisted/Burnet%20Road%20corridor%20project/2026-11-23-0639.pdf), [26 Nov 2026 06:59](https://archive.changesaroundme.com/_unlisted/Burnet%20Road%20corridor%20project/2026-11-26-0659.pdf)
 
 Files:
 - [NoLa-Burnet - Appendix - A - Recommended Improvements.pdf](https://archive.changesaroundme.com/_unlisted/Burnet%20Road%20corridor%20project/files/2026-09-19-0007/NoLa-Burnet%20-%20Appendix%20-%20A%20-%20Recommended%20Improvements.pdf) — 19 Sep 2026 00:07, 19.8 MB
@@ -1482,10 +1503,7 @@ Files:
 - [burnet-and-esperanza.jpg](https://archive.changesaroundme.com/_unlisted/Burnet%20Road%20corridor%20project/files/2026-10-27-0725/burnet-and-esperanza.jpg) — 27 Oct 2026 07:25, 0.3 MB
 - [burnet-and-gault.jpg](https://archive.changesaroundme.com/_unlisted/Burnet%20Road%20corridor%20project/files/2026-10-27-0725/burnet-and-gault.jpg) — 27 Oct 2026 07:25, 0.4 MB
 - [burnet-and-kramer.jpg](https://archive.changesaroundme.com/_unlisted/Burnet%20Road%20corridor%20project/files/2026-10-27-0725/burnet-and-kramer.jpg) — 27 Oct 2026 07:25, 0.5 MB
-
-### East Austin Parking Community survey questions
-
-Captures: [1 Sep 2026 16:42](https://archive.changesaroundme.com/_unlisted/East%20Austin%20Parking%20Community%20survey%20questions/2026-09-01-1642.pdf)
+- [Burnet Road Traffic Changes Expected Week of November 23.pdf](https://archive.changesaroundme.com/_unlisted/Burnet%20Road%20corridor%20project/files/2026-11-26-0735/Burnet%20Road%20Traffic%20Changes%20Expected%20Week%20of%20November%2023.pdf) — 26 Nov 2026 07:35, 0.6 MB
 
 ### East Riverside Corridor Planning Initiative Survey - Round 2
 
@@ -1493,6 +1511,10 @@ Captures: [7 Sep 2026 23:51](https://archive.changesaroundme.com/_unlisted/East%
 
 Files:
 - [Resolution No. 20240201-054 (ETOD Overlay).pdf](https://archive.changesaroundme.com/_unlisted/East%20Riverside%20Corridor%20Planning%20Initiative%20Survey%20-%20Round%202/files/2026-09-07-2351/Resolution%20No.%2020240201-054%20%28ETOD%20Overlay%29.pdf) — 7 Sep 2026 23:51, 2.9 MB
+
+### Error
+
+Captures: [24 Oct 2026 06:34](https://archive.changesaroundme.com/_unlisted/Error/2026-10-24-0634.pdf), [26 Oct 2026 08:14](https://archive.changesaroundme.com/_unlisted/Error/2026-10-26-0814.pdf), [26 Oct 2026 08:15](https://archive.changesaroundme.com/_unlisted/Error/2026-10-26-0815.pdf), [17 Nov 2026 07:54](https://archive.changesaroundme.com/_unlisted/Error/2026-11-17-0754.pdf), [19 Nov 2026 08:09](https://archive.changesaroundme.com/_unlisted/Error/2026-11-19-0809.pdf)
 
 ### Project Open House
 
