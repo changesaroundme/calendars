@@ -393,6 +393,38 @@ def has_future_events(events: list[Event], today: date) -> bool:
     return any(event_day(e) >= today for e in events)
 
 
+# How long a calendar may have nothing ahead before that is a fault. A feed
+# with only past events used to fail the build the next morning. That is the
+# right alarm for a stale schedule, and the wrong one for a publisher that has
+# simply not posted its next meeting: TxDOT's last listed item was 1 Dec 2026
+# and the build went red on 2 Dec, twice a day, with nothing broken. The turn
+# of the year does this to every body that posts its schedule a year at a
+# time. Within the grace it is a warning in the log and the run summary.
+QUIET_GRACE = timedelta(days=45)
+
+
+def quiet_since(events: list[Event], today: date) -> tuple[date, bool] | None:
+    """None while something is ahead (or there are no events at all);
+    otherwise (day of the newest event, True once that is past QUIET_GRACE)."""
+    if not events or has_future_events(events, today):
+        return None
+    last = max(event_day(e) for e in events)
+    return last, today - last > QUIET_GRACE
+
+
+def _selftest_quiet_grace() -> None:
+    """2 Dec 2026: TxDOT's newest item was the day before. A warning, and a
+    fault only once nothing has been posted for QUIET_GRACE."""
+    ev = Event(source="txdotev", summary="TxDOT: hearing", start=date(2026, 12, 1),
+               location="", url="", kind="hearing", description="",
+               uid="txdotev-selftest-20261201@calendars.changesaroundme.com")
+    assert quiet_since([], date(2026, 12, 2)) is None
+    assert quiet_since([ev], date(2026, 12, 1)) is None               # today counts as ahead
+    assert quiet_since([ev], date(2026, 12, 2)) == (date(2026, 12, 1), False)
+    assert quiet_since([ev], date(2027, 1, 15)) == (date(2026, 12, 1), False)   # day 45
+    assert quiet_since([ev], date(2027, 1, 16)) == (date(2026, 12, 1), True)    # day 46
+
+
 # A fetch that fails on the network (refused, timed out, 5xx through all
 # retries) only turns the build red once it has kept failing for
 # NETWORK_GRACE: every one of the red builds 18-25 Sep 2026 after the LCRA fix
@@ -477,6 +509,7 @@ def main() -> int:
         _selftest_monotone_merge()  # the 2026-08-25 decay incident as a test
         _selftest_network_grace()
         _selftest_condense_mixed()  # the 2026-10-13 date-vs-datetime crash
+        _selftest_quiet_grace()     # the 2026-12-02 nothing-posted-yet alarm
     now = datetime.now(timezone.utc)
     session = requests.Session()
     session.headers["User-Agent"] = USER_AGENT
@@ -688,10 +721,22 @@ def main() -> int:
             # age past naturally, and that's not a parser regression.
             # Sporadic sources skip this too — past-only is their normal
             # state whenever the retained history outlives a hearing lull.
-            if not offline and not sporadic and not has_future_events(events, today):
+            quiet = None if offline or sporadic else quiet_since(events, today)
+            if quiet and quiet[1]:
                 problems.append(
-                    f"{key}: no future events (all {len(events)} are in the past)"
+                    f"{key}: no future events for {(today - quiet[0]).days} days "
+                    f"(all {len(events)} are in the past; the last was "
+                    f"{quiet[0]:%-d %b %Y})"
                 )
+            elif quiet:
+                note = (f"{key}: nothing scheduled after {quiet[0]:%-d %b %Y}; "
+                        f"a fault from {quiet[0] + QUIET_GRACE + timedelta(days=1):%-d %b %Y} "
+                        "if nothing is posted by then")
+                print(f"[{key}] {note.split(': ', 1)[1]}")
+                print("::warning title=Nothing scheduled ahead::" + note)
+                if summary_path := os.environ.get("GITHUB_STEP_SUMMARY"):
+                    with open(summary_path, "a") as f:
+                        f.write(f"- Nothing scheduled ahead: {note}\n")
         unhealthy.extend(problems)
 
         # --- write outputs ---

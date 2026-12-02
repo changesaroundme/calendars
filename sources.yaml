@@ -637,20 +637,29 @@ organizations:
         archive: yes
         parse: html
         added: 2026-07-26
+      # expect: sporadic on the three pages below (2 Dec 2026). The two
+      # committees meet about quarterly from a table posted a year at a time,
+      # and the index only sometimes has an Austin or statewide item, so
+      # weeks with nothing ahead are normal: after the 1 Dec 2026 hearing
+      # nothing was listed and the build failed on "no future events". The
+      # adapter's own checks still catch a page that changes shape.
       - slug: txdot-bpac
         name: Bicycle and Pedestrian Advisory Committee
         url: https://www.txdot.gov/about/advisory-committees/bicycle-pedestrian-advisory-committee.html
         calendar: txdotev
+        expect: sporadic
         added: 2026-07-26
       - slug: txdot-ptac
         name: Public Transportation Advisory Committee
         url: https://www.txdot.gov/about/advisory-committees/public-transportation-advisory-committee.html
         calendar: txdotev
+        expect: sporadic
         added: 2026-07-26
       - slug: txdot-hearings-meetings
         name: Hearings and meetings index
         url: https://www.txdot.gov/projects/hearings-meetings.html
         calendar: txdotev
+        expect: sporadic
         added: 2026-07-28
       - slug: txdot-bike-ped-coordinators
         name: Bicycle and pedestrian coordinators
@@ -783,7 +792,12 @@ organizations:
 
   Legislature:
     name: Texas Legislature
-    defaults: {calendar-pages: {expect: every 2 years from 2025 Jan-May}}
+    # Hearings are expected from March, not January (2 Dec 2026): a regular
+    # session convenes in mid-January, but committees are named over the
+    # following weeks and the watched ones post few hearings before March.
+    # Expecting them from 1 Jan would have failed every build until the
+    # first one appeared. Hearings posted earlier are still published.
+    defaults: {calendar-pages: {expect: every 2 years from 2025 Mar-May}}
     pages:
       - slug: legislature-senate-events
         name: Senate committee events

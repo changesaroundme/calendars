@@ -86,9 +86,11 @@ Design notes worth keeping in mind:
   UID is frozen, so renames never change identity. CAMPO and ATP events
   keep their feeds' own UIDs (those feeds are the system of record).
 - **Health checks over silence.** A source yielding zero events, shrinking
-  more than half versus its last snapshot, or containing no future events
-  turns the Actions run red (sporadic sources like the legislature are
-  exempt from the emptiness alarms — quiet stretches are normal) — but
+  more than half versus its last snapshot, or with nothing ahead for more
+  than 45 days turns the Actions run red (within the 45 days it is a
+  warning: a publisher that has not posted its next meeting yet is not a
+  fault; sporadic sources like the legislature are exempt from the
+  emptiness alarms altogether — quiet stretches are normal) — but
   calendars still publish, with `all.ics`
   backfilled from the last-good snapshot for any source that failed
   outright. Scraper breakage should be loud; stale data shouldn't take

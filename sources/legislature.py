@@ -22,7 +22,8 @@ Two quirks drive the design:
 * **Hearings are sporadic.** Zero upcoming hearings (or only past ones in
   the archive) is a normal, healthy state between interim hearing bursts.
   sources.yaml says when to expect content (`every 2 years from 2025
-  Jan-May` on the two Legislature rows); build.py reads that and skips the
+  Mar-May` on the two Legislature rows: committees are named in the weeks
+  after a session convenes in January); build.py reads that and skips the
   0-events and no-future-events alarms outside the window.
 
 Cancellations: the row gets class="cancelled" and a CANCELLED note; the
