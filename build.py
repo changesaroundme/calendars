@@ -93,7 +93,7 @@ DERIVED_FEEDS = {
 }
 
 USER_AGENT = (
-    "cam-calendars/1.0 (+https://github.com/changesaroundme/calendars; "
+    "cam-calendars/1.0 (+https://github.com/changesaroundme/cals; "
     "ian@changesaroundme.com) public-meeting calendar builder"
 )
 

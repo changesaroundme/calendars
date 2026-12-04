@@ -11,9 +11,9 @@ Pages. The build runs at 11:17 and 23:17 UTC and on every push to `main`.
 
 **Subscribe: <https://changesaroundme.com/calendar>** — the canonical feed
 directory. The data itself is served from
-<https://changesaroundme.github.io/calendars/>, including the browsable
+<https://calendars.changesaroundme.com/>, including the browsable
 combined calendar at
-[`embed.html`](https://changesaroundme.github.io/calendars/embed.html).
+[`embed.html`](https://calendars.changesaroundme.com/embed.html).
 
 **Sources**
 
@@ -170,5 +170,12 @@ roughly in order: audit every source for past-event retention (Legistar
 orgs and the legislature keep their own history; CTRMA, the feeds, and
 the committee tables are unverified), promote the SOS open-meetings
 watcher from shadow mode to enrichment (times/addresses/agendas/
-cancellations onto existing events), and a custom domain
-(`calendars.changesaroundme.com`) before the URLs spread widely.
+cancellations onto existing events).
+
+**Addresses.** Since 3 Dec 2026 the feeds are served from the custom
+domain `calendars.changesaroundme.com` (set in `docs/CNAME`), so the feed
+addresses no longer depend on this repository's name or owner. The earlier
+address, `changesaroundme.github.io/calendars/`, stopped working that day
+when the repository moved to the `changesaroundme` organization as `cals`.
+Event IDs still end in `@calendars.changesaroundme.com`; do not change
+that suffix, or every event would duplicate for subscribers.
