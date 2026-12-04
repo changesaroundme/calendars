@@ -150,7 +150,7 @@ def render(rows: list[dict[str, str]], status: dict, now: datetime,
 last time its content differed from the previous read; <b>Archive</b> is the newest saved copy
 of the page in the web archive (linked once the archive is online). Updated {fmt(generated)} (Central).</p>
 {chr(10).join(body)}
-<footer>Generated from <a href="https://github.com/changesaroundme/calendars/blob/main/sources.yaml">sources.yaml</a>
+<footer>Generated from <a href="https://github.com/changesaroundme/cals/blob/main/sources.yaml">sources.yaml</a>
 and <a href="./status.json">status.json</a>, with capture times from <a href="./captures.json">captures.json</a>.
 A <a href="{KB}">Changes Around Me</a> project.</footer>
 </body>
