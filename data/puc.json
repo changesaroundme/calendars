@@ -354,7 +354,7 @@
   "source": "puc",
   "summary": "PUC: Open Meeting",
   "start": "2026-12-03T09:30:00",
-  "end": "2026-12-03T17:00:00",
+  "end": "2026-12-03T11:30:00",
   "location": "Commissioners' Hearing Room 7-100, William B. Travis Building, 1701 N. Congress Ave., Austin, TX 78701",
   "url": "https://www.puc.texas.gov/agency/calendar/AppointmentDetail.aspx?ID=1777",
   "status": "CANCELLED",
@@ -430,19 +430,6 @@
  },
  {
   "source": "puc",
-  "summary": "PUC: Workshop",
-  "start": "2026-12-08",
-  "end": null,
-  "location": "EOP Workshop",
-  "url": "https://www.puc.texas.gov/agency/calendar/AppointmentDetail.aspx?ID=1839",
-  "status": "CONFIRMED",
-  "kind": "regular",
-  "uid": "puc-cal-1839-20261208@calendars.changesaroundme.com",
-  "description": "Watch live or archived: http://www.adminmonitor.com/tx/puct/workshop/20261208/",
-  "all_day": true
- },
- {
-  "source": "puc",
   "summary": "PUC: Open Meeting ERCOT",
   "start": "2026-12-08",
   "end": null,
@@ -453,6 +440,19 @@
   "uid": "puc-cal-1857-20261208@calendars.changesaroundme.com",
   "description": "Watch live or archived: http://www.adminmonitor.com/tx/puct/workshop/20261208/",
   "all_day": true
+ },
+ {
+  "source": "puc",
+  "summary": "PUC: Workshop",
+  "start": "2026-12-08T09:00:00",
+  "end": "2026-12-08T13:00:00",
+  "location": "EOP Workshop",
+  "url": "https://www.puc.texas.gov/agency/calendar/AppointmentDetail.aspx?ID=1839",
+  "status": "CONFIRMED",
+  "kind": "regular",
+  "uid": "puc-cal-1839-20261208@calendars.changesaroundme.com",
+  "description": "Watch live or archived: http://www.adminmonitor.com/tx/puct/workshop/20261208/",
+  "all_day": false
  },
  {
   "source": "puc",
